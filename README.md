@@ -106,3 +106,17 @@ src/amlguard/
 tests/          10 tests: leakage, citations, audit tampering, guards, replay, end to end
 results/        dashboard.html and metrics.json from one run (seed 7, which cleared 46% of false alarms, a good seed), bench.json from the four-seed benchmark
 ```
+
+## Real Public Data Benchmark
+
+AMLGuard's unchanged pipeline (default rules, model and policy) was run on the public PaySim dataset (https://huggingface.co/datasets/theman10/paysim): all transactions sent or received by 40,000 seeded-random accounts, 40,128 transactions, 46 labeled fraud transactions.
+
+| Measure | Value |
+|---|---|
+| Alerts | 40,520, of which 44 fraud-labeled |
+| Fraud transactions covered by any alert | 44 of 46 |
+| Test-slice ROC-AUC | 0.882 (0.819 without network features) |
+| Real alerts in the top 10% of the queue | 77.3% |
+| Real alerts auto-cleared | 0 |
+
+PaySim amounts are far above the default 10,000 large-transaction threshold, so almost every transaction was alerted and nothing was auto-cleared. Details: [benchmarks/REPORT.md](benchmarks/REPORT.md).
