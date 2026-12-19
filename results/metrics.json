@@ -1,0 +1,74 @@
+{
+  "dataset": {
+    "customers": 30000,
+    "transactions": 993991,
+    "days": 180,
+    "laundering_cases": 120,
+    "alerts": 27168,
+    "real_alert_share": 0.030918727915194347,
+    "rules_case_recall": 0.8416666666666667,
+    "rules_case_recall_stealthy": 0.36666666666666664
+  },
+  "model": {
+    "version": "hgb-2026.12",
+    "test": {
+      "alerts": 6629,
+      "real": 188,
+      "base_rate": 0.02836023532961231,
+      "roc_auc": 0.9582693317741727,
+      "pr_auc": 0.7390372508958059,
+      "recall_in_top_10pct": 0.8882978723404256,
+      "recall_in_top_20pct": 0.9095744680851063
+    },
+    "roc_auc_without_network": 0.9439684930647085,
+    "pr_auc_without_network": 0.732793239547421
+  },
+  "thresholds": {
+    "clear": 0.004438119239810228,
+    "escalate": 0.14759764219643443,
+    "target_recall": 0.99
+  },
+  "policy_version": "policy-2026.12",
+  "triage_on_test_slice": {
+    "alerts": 6629,
+    "real_alerts": 188,
+    "auto_clear": {
+      "alerts": 2972,
+      "real": 9,
+      "precision": 0.003028263795423957
+    },
+    "review": {
+      "alerts": 3432,
+      "real": 41,
+      "precision": 0.011946386946386946
+    },
+    "escalate": {
+      "alerts": 225,
+      "real": 138,
+      "precision": 0.6133333333333333
+    },
+    "share_of_alerts_needing_a_human": 0.5516669180871927,
+    "false_alarms_auto_cleared": 0.4600217357553175,
+    "real_alerts_auto_cleared": 9,
+    "cases_in_test": 20,
+    "cases_missed_by_autoclear": 0
+  },
+  "explanations": {
+    "explained": 6629,
+    "citation_problems": 0
+  },
+  "timing_seconds": {
+    "generate_data": 4.9,
+    "rules": 13.59,
+    "features": 8.37,
+    "train_and_score": 0.77,
+    "policy": 0.02,
+    "explain": 8.02
+  },
+  "caveats": [
+    "All data is synthetic. Numbers show how the system behaves on a generated world, not on a real bank.",
+    "The test slice holds the newest 25% of alerts and a small number of cases, so single-run results are noisy. Use `amlguard bench` for ranges across seeds.",
+    "Rules in this demo miss some real cases (stealthy ones). Triage cannot recover cases no rule alerted on.",
+    "Production use needs validation on the institution's own labelled alerts, model-risk sign-off and load testing."
+  ]
+}

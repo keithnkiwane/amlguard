@@ -1,0 +1,100 @@
+{
+  "runs": [
+    {
+      "seed": 11,
+      "tx": 986441,
+      "alerts": 27539,
+      "roc_auc": 0.9597785808402483,
+      "roc_auc_no_network": 0.9407806191117093,
+      "pr_auc": 0.7300058572386429,
+      "top10_recall": 0.8582677165354331,
+      "false_alarms_cleared": 0.20711828921788544,
+      "real_alerts_cleared": 0,
+      "real_alerts": 127,
+      "cases": 21,
+      "cases_missed": 0,
+      "seconds": 33.8
+    },
+    {
+      "seed": 12,
+      "tx": 987743,
+      "alerts": 26096,
+      "roc_auc": 0.9473192265110923,
+      "roc_auc_no_network": 0.9078467098085636,
+      "pr_auc": 0.6195507045191334,
+      "top10_recall": 0.8227848101265823,
+      "false_alarms_cleared": 0.3394933885614147,
+      "real_alerts_cleared": 0,
+      "real_alerts": 158,
+      "cases": 17,
+      "cases_missed": 0,
+      "seconds": 32.35
+    },
+    {
+      "seed": 13,
+      "tx": 986662,
+      "alerts": 27958,
+      "roc_auc": 0.9232866540800204,
+      "roc_auc_no_network": 0.8923696851980134,
+      "pr_auc": 0.5932983929400321,
+      "top10_recall": 0.7575757575757576,
+      "false_alarms_cleared": 0.33273569400866576,
+      "real_alerts_cleared": 4,
+      "real_alerts": 165,
+      "cases": 23,
+      "cases_missed": 0,
+      "seconds": 32.96
+    },
+    {
+      "seed": 14,
+      "tx": 990236,
+      "alerts": 27786,
+      "roc_auc": 0.9841643180343195,
+      "roc_auc_no_network": 0.9518882096386965,
+      "pr_auc": 0.835044461878188,
+      "top10_recall": 0.9318181818181818,
+      "false_alarms_cleared": 0.3434177025610304,
+      "real_alerts_cleared": 0,
+      "real_alerts": 132,
+      "cases": 20,
+      "cases_missed": 0,
+      "seconds": 33.57
+    }
+  ],
+  "summary": {
+    "roc_auc": {
+      "mean": 0.9536371948664202,
+      "min": 0.9232866540800204,
+      "max": 0.9841643180343195
+    },
+    "roc_auc_no_network": {
+      "mean": 0.9232213059392457,
+      "min": 0.8923696851980134,
+      "max": 0.9518882096386965
+    },
+    "pr_auc": {
+      "mean": 0.6944748541439991,
+      "min": 0.5932983929400321,
+      "max": 0.835044461878188
+    },
+    "top10_recall": {
+      "mean": 0.8426116165139887,
+      "min": 0.7575757575757576,
+      "max": 0.9318181818181818
+    },
+    "false_alarms_cleared": {
+      "mean": 0.3056912685872491,
+      "min": 0.20711828921788544,
+      "max": 0.3434177025610304
+    },
+    "seconds": {
+      "mean": 33.17,
+      "min": 32.35,
+      "max": 33.8
+    },
+    "real_alerts_cleared_total": 4,
+    "real_alerts_total": 582,
+    "cases_missed_total": 0,
+    "cases_total": 81
+  }
+}
