@@ -2,6 +2,8 @@
 
 Alert triage for banks, mobile money operators, telcos and fintechs. Rule-based monitoring raises thousands of alerts and almost all are false alarms. AMLGuard scores every alert, explains the score with cited evidence, sees the network around each customer, clears only the safest alerts, and keeps a tamper-evident record of every decision.
 
+**Live analyst queue:** https://amlguard-keith-442e.vercel.app (synthetic data)
+
 Part of a family with LeakGuard (revenue leakage) and KYCGuard (customer onboarding). AMLGuard picks up after KYC: it reads the customer's risk profile and watches what they do next.
 
 > All data in this repository is synthetic. Results show how the system behaves on a generated world with known answers. They are not a claim about performance at any real institution.
