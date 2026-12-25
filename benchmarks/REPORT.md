@@ -16,12 +16,16 @@ PaySim is itself simulated data, but it is an independent public dataset, not ge
 
 ## Command
 
+Run from the repository root:
+
 ```bash
-bash download_data.sh
-python amlguard/benchmark_amlguard_paysim.py
+bash benchmarks/download_data.sh
+python benchmarks/benchmark_amlguard_paysim.py
 ```
 
-## Results (from `results/amlguard_paysim_results.json`)
+`benchmarks/download_data.sh` writes the public PaySim file to `benchmarks/data/paysim.csv` (generated, not committed). The benchmark script writes generated outputs to `benchmarks/results/` (not committed). The committed snapshot of the published numbers is `benchmarks/amlguard_paysim_results.json`.
+
+## Results (from `benchmarks/amlguard_paysim_results.json`)
 
 | Measure | Value |
 |---|---|
