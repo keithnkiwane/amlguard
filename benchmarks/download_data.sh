@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Downloads the public datasets used by the GuardSuite public-data benchmarks into ./data.
+# Downloads the public datasets used by the public-data benchmarks into benchmarks/data/.
 # Raw data is not committed to git.
+# Run from the repository root: bash benchmarks/download_data.sh
 set -euo pipefail
 cd "$(dirname "$0")" && mkdir -p data && cd data
 curl -sSL -o sdn.csv https://www.treasury.gov/ofac/downloads/sdn.csv

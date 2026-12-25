@@ -22,7 +22,11 @@ Mapping onto AMLGuard's two input tables (unchanged pipeline: rules -> features 
                           Profile-based guards (PEP, high tier, KYC pending) therefore cannot fire.
 Rule thresholds, model settings and policy are the repository defaults; nothing is tuned.
 
-  python amlguard/benchmark_amlguard_paysim.py
+Run from the repository root (after `bash benchmarks/download_data.sh`):
+  python benchmarks/benchmark_amlguard_paysim.py
+
+Reads `benchmarks/data/paysim.csv` (generated, not committed). Writes generated outputs to
+`benchmarks/results/` (not committed). The committed snapshot is `benchmarks/amlguard_paysim_results.json`.
 """
 import json
 import subprocess
@@ -34,7 +38,7 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE  # data/ and results/ live next to this script
+ROOT = HERE  # benchmarks/data/ and benchmarks/results/ live next to this script
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "src"))
 from amlguard.datagen import Dataset  # noqa: E402
